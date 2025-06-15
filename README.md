@@ -7,7 +7,9 @@
 -->
 
 Eu sou estudante de engenharia de computação, gosto de trabalhar com analise de dados e sou curioso em pesquisa operacional.
-Atualmente sou pesquisador na área de Deep Learning, e uso a linguagem python.
+Atualmente estudo sobre engenharia de software com foco em microsserviços, engenharia de dados com foco em integraçao batch e nrt, estudo de estrutura de dados com foco em formato de dados para processamento de grande porte.
+
+Gosto de trabalhar embarcados e comunicaçao sem fio com foco em pequenas e longas distancias.
 
 <!--
 I'm a computer engineering student, I like to work with data analysis and I'm curious about operational research.<br />
